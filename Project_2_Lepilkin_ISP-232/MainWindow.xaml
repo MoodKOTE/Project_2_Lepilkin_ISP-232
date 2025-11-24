@@ -1,0 +1,37 @@
+﻿<Window x:Class="Project_2_Lepilkin_ISP_232.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Project_2_Lepilkin_ISP_232"
+        mc:Ignorable="d"
+        Title="Clicker" Height="450" Width="800">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+
+        </Grid.ColumnDefinitions>
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="80*"/>
+            <RowDefinition Height="80*"/>
+            <RowDefinition Height="145*"/>
+            <RowDefinition Height="145*"/>
+        </Grid.RowDefinitions>
+
+        <Label Grid.Column="1" Content="Цель: 10000" HorizontalAlignment="Left" VerticalAlignment="Center" FontSize="36" FontWeight="Bold" Margin="24,0,0,0"/>
+        <TextBlock x:Name="Text" Grid.Column="1" Text="Ваш счет: 0" HorizontalAlignment="Left" Grid.Row="1" VerticalAlignment="Center" FontSize="24" FontWeight="Bold" TextWrapping="Wrap" MaxWidth="200" Margin="24,0,0,0" />
+        <Button x:Name="BtnCounter"  Click="BtnCounterClicked" Grid.Column="1" Content="Жмякай" HorizontalAlignment="Center" Grid.Row="3" VerticalAlignment="Center" Height="85" Width="200" FontSize="36" FontWeight="Bold"/>
+        <Button x:Name="BtnUpgrade" Click="BtnUpgradeClicked" Content="Купить улучшение: 10 очков" HorizontalAlignment="Center" Margin="0,45,0,0" Grid.Row="3" VerticalAlignment="Top" Height="66" Width="247" FontSize="16" FontWeight="Bold"  />
+        <TextBlock Text="Улучшение кнопки (+1 к клику)" HorizontalAlignment="Center" Margin="0,4,0,0" Grid.Row="3" VerticalAlignment="Top" Width="267" FontSize="16" FontWeight="Bold" TextWrapping="Wrap" TextAlignment="Center"/>
+        <Button x:Name="BtnHelper" Click="BtnHelperClicked" Grid.Column="2" Content="Купить помощника: 10 очков" HorizontalAlignment="Center" Margin="0,45,0,0" Grid.Row="3" VerticalAlignment="Top" Height="66" Width="247" FontSize="16" FontWeight="Bold"/>
+        <TextBlock Text="Купить помощника (2 очка/сек)" HorizontalAlignment="Center" Margin="0,4,0,0" Grid.Row="3" VerticalAlignment="Top" Width="267" FontSize="16" FontWeight="Bold" TextWrapping="Wrap" TextAlignment="Center" Grid.Column="2"/>
+        <Label x:Name="Upgr" Content="Кол-во улучшений: 0" HorizontalAlignment="Left" Margin="13,5,0,0"   VerticalAlignment="Top" Width="220" FontWeight="Bold" FontSize="14"/>
+        <Label x:Name="Helper" Content="Кол-во помощников: 0" HorizontalAlignment="Left" Margin="13,39,0,0"   VerticalAlignment="Top" Width="220" FontWeight="Bold" FontSize="14"/>
+
+
+
+    </Grid>
+</Window>
